@@ -8,6 +8,7 @@
 <h1><img src="./logo-light.svg#gh-light-mode-only" width="36" alt="EA" /><img src="./logo-dark.svg#gh-dark-mode-only" width="36" alt="EA" /> Eduardo Augusto</h1>
 
 <p><strong>Eduardo Developer</strong> · Desarrollador full stack</p>
+<p>Estudiante de Ciencias de la Computación en el IF Goiano</p>
 
 Desarrollo interfaces web rápidas y fáciles de usar y los backends que las sustentan, con atención al rendimiento, type safety y código fácil de mantener.
 

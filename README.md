@@ -8,6 +8,7 @@
 <h1><img src="./logo-light.svg#gh-light-mode-only" width="36" alt="EA" /><img src="./logo-dark.svg#gh-dark-mode-only" width="36" alt="EA" /> Eduardo Augusto</h1>
 
 <p><strong>Eduardo Developer</strong> · Full stack developer</p>
+<p>Computer Science student at IF Goiano</p>
 
 I build fast, easy-to-use web interfaces and the backends behind them, with a focus on performance, type safety, and maintainable code.
 
