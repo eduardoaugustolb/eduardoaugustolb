@@ -69,9 +69,9 @@ In progress · TypeScript, Bun · Clean Architecture and Hexagonal Architecture.
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/dark/git.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/light/git.svg" height="28" align="middle" alt="Git" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/dark/github.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/light/github.svg" height="28" align="middle" alt="GitHub" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/dark/linux.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/light/linux.svg" height="28" align="middle" alt="Linux" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./badges/dark/zed.svg" /><img src="./badges/light/zed.svg" height="28" align="middle" alt="Zed" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./badges/dark/vscode.svg" /><img src="./badges/light/vscode.svg" height="28" align="middle" alt="VS Code" /></picture>
 </p>
-
-Zed · VS Code
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/svg/paper/chart.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/svg/ink/chart.svg" height="24" align="top" alt="" /></picture> Activity
 
