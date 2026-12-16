@@ -56,7 +56,12 @@ En desarrollo · TypeScript, Bun · Clean Architecture y arquitectura hexagonal.
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/dark/redis.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/98579f34f5746755a4f1c692c7b00f2e5a3f5b0e/icons/badges/light/redis.svg" height="28" align="middle" alt="Redis" /></picture>
 </p>
 
-Hono · Express · Fastify · Drizzle ORM
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/dark/hono.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/light/hono.svg" height="28" align="middle" alt="Hono" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/dark/express.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/light/express.svg" height="28" align="middle" alt="Express" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/dark/fastify.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/light/fastify.svg" height="28" align="middle" alt="Fastify" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/dark/drizzle.svg" /><img src="https://raw.githubusercontent.com/eduardoaugustolb/assets/8cb76b0b4a71a9edd986a7bf8596b752d87ffbac/icons/badges/light/drizzle.svg" height="28" align="middle" alt="Drizzle ORM" /></picture>
+</p>
 
 <p><strong>Herramientas:</strong></p>
 
